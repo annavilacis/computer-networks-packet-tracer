@@ -81,5 +81,4 @@ The original lab report recorded intermittent packet loss (50% in one inter-camp
 4. Use Simulation mode or the end-device command prompt to examine packet flows and connectivity.
 
 ## Academic context
-
-This project was completed collaboratively by Group 5 as part of the Computer Networks course at UPF, using a course-provided starter topology. It is an educational simulation, not an actual deployment of the university's network.
+It is an educational simulation, not an actual deployment of the university's network.
