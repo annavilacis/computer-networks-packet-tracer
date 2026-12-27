@@ -1,6 +1,6 @@
 # Multi-Campus Network Design and Simulation
 
-Academic project developed in the Computer Networks course of the Telecommunications Engineering degree at Pompeu Fabra University (UPF), during the 2023–2024 academic year.
+Academic project developed during the 2023–2024 academic year.
 
 The aim was to design and simulate a corporate network connecting three university campuses — Ciutadella (CIU), Comunicació (COM), and Mar (MAR) — using Cisco Packet Tracer. The project integrates network infrastructure, IPv4 addressing, static routing, VLAN segmentation, wireless access, and application-layer services.
 
